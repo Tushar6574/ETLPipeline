@@ -3,8 +3,8 @@
   "data_provider": "Central Water Commission (CWC) via National Water Data Portal (NWDP, nwdp.nwic.gov.in)",
   "description": "Hourly river water level readings for key CWC gauge stations across major Indian river basins, sourced from the CWC Telemetry and Manual datasets on NWDP and categorised into hydrological alert statuses (NORMAL / WARNING / DANGER / HIGH_FLOOD_EXCEEDED).",
   "temporalCoverage": {
-    "start_date": "2025-11-29T02:30:00Z",
-    "end_date": "2026-11-28T12:30:00Z"
+    "start_date": "2025-11-30T18:30:00Z",
+    "end_date": "2026-11-29T03:30:00Z"
   },
   "monitored_basins": [
     "Cauvery",
@@ -45,7 +45,7 @@
       "warning_level_m": 23.0,
       "danger_level_m": 23.5,
       "high_flood_level_m": 24.0,
-      "records": 3052
+      "records": 3067
     },
     {
       "station_code": "NRMMDL",
@@ -78,7 +78,7 @@
       "warning_level_m": 137.0,
       "danger_level_m": 137.5,
       "high_flood_level_m": 138.5,
-      "records": 4044
+      "records": 4043
     },
     {
       "station_code": "YMNDLH",
@@ -92,10 +92,10 @@
       "records": 0
     }
   ],
-  "total_records": 13127,
+  "total_records": 13141,
   "alert_status_distribution": {
-    "NORMAL": 8216,
-    "WARNING": 2381,
+    "NORMAL": 8231,
+    "WARNING": 2380,
     "DANGER": 1634,
     "HIGH_FLOOD_EXCEEDED": 796
   },
@@ -188,5 +188,5 @@
     }
   ],
   "retention_days": 365,
-  "generated_at": "2026-11-30T00:17:28Z"
+  "generated_at": "2026-11-30T09:53:44Z"
 }
